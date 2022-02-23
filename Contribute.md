@@ -1,5 +1,3 @@
-# Contribute
-
 ## Repository setup
   We use a [GitHub Organization](https://github.com/ITU-DevOps-N) to manage our repositories.
   For this repository we have set up branch protection rules where `main` and `develop` branch requires approval from 2-3 members to merge.
