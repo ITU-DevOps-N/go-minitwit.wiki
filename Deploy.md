@@ -1,7 +1,7 @@
-# Go Minitwit!
+# Digital Ocean
+
 [![DigitalOcean Referral Badge](https://web-platforms.sfo2.digitaloceanspaces.com/WWW/Badge%203.svg)](https://www.digitalocean.com/?refcode=7cb197c4e0cb&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge)
 
-## Go-Minitwit on Digital Ocean
 To deploy our application on Digital Ocean, we used Vagrant. Vagrant is a tool that allows us to create and provision virtual machines.
 In our case, Vagrant will create a droplet on Digital Ocean and provision it with the necessary software and configuration.
 More specifically it will:
@@ -13,7 +13,7 @@ More specifically it will:
 - Start Go-Minitwit service
 - 
 
-### Deploy
+## Deploy
 Install Vagrant plugin for Digital Ocean:
 `vagrant plugin install vagrant-digitalocean`
 
