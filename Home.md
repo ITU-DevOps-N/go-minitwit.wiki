@@ -1,1 +1,3 @@
-Welcome to the go-minitwit wiki!
+Welcome to the Go Minitwit wiki!
+
+
