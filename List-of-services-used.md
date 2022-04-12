@@ -1,5 +1,3 @@
-# List of services: 
-
 ## Primary: 
 
 Vagrant: 
