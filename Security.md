@@ -44,6 +44,92 @@ We have decided to construct our risk scenarios based on the OWASP top 10 awaren
 
 # Risk Analysis
 
+Risk scenario
+Likelihood
+Impact
+Risk
+Todo
+1a
+M
+L
+L
+-
+1b
+L
+H
+M
+-
+2a
+H
+M
+H
+Encrypt communications to ensure adversary cannot read information sent. 
+Authenticate packets to prevent spoofed packets.
+Implement EDR (Endpoint Detection and Response software) 
+3a
+H
+H
+H
+Sanitize SQL inputs
+4a
+L/M
+M
+M
+Investigate logs to find design flaw
+5a
+L
+H
+M
+Secure credentials/secrets for gaining access to logging services better
+5b
+L
+H
+L
+Review awareness and security best practices between developers/staff
+6a
+L
+M
+M
+-
+6b
+L
+M
+L
+Investigate how to harden vulnerable system component (if not possible - investigate replacements)
+7a
+L
+L
+L
+Salt + hashed passwords in database
+7b
+L
+H
+L
+Review awareness and security best practices between developers/staff
+8a
+M
+M
+M
+Investigate our libraries and dependencies, ensuring they are only consuming trusted repositories
+9a
+M
+H
+M/H
+Ensure log data is encoded correctly to prevent injections or attacks on the logging or monitoring systems.
+9b
+L
+H
+M
+Review our choice of logging systems
+10a
+M
+M
+M
+Sanitize and validate all client-supplied input data.
+Restrict connectivity to internal ports.
+
+
+
 # Pen-Test System 
 We used Arachi (https://www.arachni-scanner.com/) to test our system for vulnerabilities. 
 
