@@ -50,5 +50,9 @@ We have decided to construct our risk scenarios based on the OWASP top 10 awaren
 
 # Pen-Test System 
 We used Arachi (https://www.arachni-scanner.com/) to test our system for vulnerabilities. 
+High priority: our system is vulnerable to XSS (cross-site-scripting) 
+Medium priority: unecrypted password form and common directories
+Low priority: Password field with auto-complete, missing x-frame-options header
 
+We will priotize to fix XSS. To do this we will sanitize the input. "Your application code should never output data received as input directly to the browser without checking it for malicious code." form https://www.acunetix.com/websitesecurity/cross-site-scripting/
 
