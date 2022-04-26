@@ -56,3 +56,4 @@ We used Arachi (https://www.arachni-scanner.com/) to test our system for vulnera
 
 We will priotize to fix XSS. To do this we will sanitize the input. "Your application code should never output data received as input directly to the browser without checking it for malicious code." form https://www.acunetix.com/websitesecurity/cross-site-scripting/
 
+The full report can be seen here: https://github.com/ITU-DevOps-N/go-minitwit/tree/develop/pen_report.html
